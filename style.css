@@ -1,0 +1,340 @@
+body {
+  background-color: #1E1E1E;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+#desktop {
+  font-family: "Inter", sans-serif;
+  background-color: #00030C;
+  text-align: center;
+  margin: auto;
+  width: 1440px;
+  min-height: 3435px; 
+  position: relative;
+  color: #FFFFFF;
+}
+
+#superior-1 {
+ width: 1440px;
+ height: 680px;
+
+ background-image: url(imagens/Background.png);
+ background-repeat: no-repeat;
+ background-position: center;
+ background-size: cover;
+
+ position: relative;
+ display: flex;
+ flex-direction: column;
+}
+
+#tres-linha {
+  font-weight: bold;
+  font-size: 28px;
+  line-height: 1.2;
+  width: 588px;
+  height: 102px;
+  margin: 125px 0 0 56px; 
+}
+
+#superior-1-1 {
+  width: 900px;
+  height: 307px;
+  margin: 25px 0px 0px 94px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+#combo {
+  width: 348px;
+  height: 100px;
+  position: relative;
+}
+
+#grupo-1 {
+  width: 291.61px;
+  height: 43px;
+  
+  position: absolute;
+  top: 0;
+  left: 118px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  z-index: 2;
+}
+
+.logo-alura-plus, .logo-alura-linguas{ 
+  display: flex;
+  align-items: center;
+  width: auto;
+  height: 43px;
+}
+
+.logo-alura-plus {
+  gap: 5px;
+}
+
+.logo-alura-linguas{
+  gap: 5px;
+}
+
+#inguas {
+  margin-bottom: -8px;
+}
+
+#combo-plus {
+  position: absolute;
+  top: 55px;
+  left: 118px;
+  width: 292px;
+  z-index: 2;
+}
+
+#grupo-1, #combo-plus {
+  position: absolute;
+  z-index: 1;
+}
+
+#retanb, #retanv, #preen1, #preen2 {
+  position: absolute;
+  z-index: 0;
+}
+
+#retanb {
+  width: 175px;
+  height: 55px;
+  position: absolute;
+  top: 25px;
+  left: 90px;
+}
+
+#retanv {
+  width: 180px;
+  height: 55px;
+  position: absolute;
+  top: 25px;
+  left: 258px;  
+}
+
+
+#preen1 {
+  position: absolute;
+  top: 17px;
+  left: 118px;
+}
+
+#preen2 {
+  position: relative;
+  top: 65px;
+  left: 90px;
+}
+
+#botoes {
+  width: 512px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.botaofundo {
+  width: 512px;
+  height: 56px;
+  background-color: #167BF7;
+  color: #FFFFFF;
+  box-sizing: border-box;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.botaofundo-1 {
+  width: 512px;
+  height: 56px;
+  background-color: transparent;
+  color: #FFFFFF;
+  box-sizing: border-box;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#baixo {
+  color: #C0C0C0;
+  font-size: 12px;
+  text-align: center;
+  margin: 0;
+}
+
+section {
+  position: relative;
+}
+
+#plataformas {
+  width: 498px;
+  height: 560px;
+  position: absolute;
+  top: 95px;
+  left: 165px;
+  z-index: 1;
+}
+
+.celular {
+  position: absolute;
+  left: 15px;
+  top: 300px;
+  z-index: 2;
+}
+
+#texto-superior {
+  width: 588px;
+  height: 114px;
+  text-align: left;
+  position: absolute;
+  top: 270px;
+  right: 120px;
+}
+
+.grande {
+  width: 588px;
+  height: 58px;
+  margin-bottom: 16px; 
+  font-size: 48px;
+}
+
+.pequeno {
+  width: 588px;
+  height: 48px;
+  line-height: 1.5;
+  font-size: 16px;
+  color: #C0C0C0;
+
+}
+
+#texto-botao-central, #telas, #notebook, #texto-inferior, #disponibilidade, #inferior-mais {
+  position: absolute;
+}
+
+#texto-botao-central {
+  width: 588px;
+  height: 144px;
+  text-align: left;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  top: 909px;
+  left: 120px;
+}
+
+#botaofundo-2 {
+  width: 162.68px;
+}
+
+#telas {
+  width: 496px;
+  height: 338.96px;
+  top: 806px;
+  right: 166px;
+  z-index: 1;
+}
+
+#tela-curso {
+  position: absolute;
+  left: 75px;
+  top: 96.97px;
+  z-index: 2;
+}
+
+#notebook {
+  width: 547px;
+  height: 324px;
+  top: 1371px;
+  left: 141px;
+}
+
+#texto-inferior {
+  width: 588px;
+  height: 114px;
+  text-align: left;
+  top: 1430px;
+  right: 120px;
+}
+
+#disponibilidade {
+  width: 1154px;
+  height: 344px;
+  left: 125px;
+  bottom: 452px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#titulo-disponibilidade {
+  font-size: 58px;
+  margin: 0 0 40px 0;
+}
+
+.aparelhos {
+  width: 339px;
+  height: 192px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.aparelhos h2 {
+  font-size: 32px;
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+#lista-aparelhos {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 70px;
+}
+
+
+#inferior-mais {
+  width: 1200px;
+  height: 207.99px;
+  position: absolute;
+  bottom: 99px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#cabeçalho {
+  width: 102px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#cabeçalho .plus {
+  display: block;
+}
+
+#linha-reta-de-frases {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+#rodape {
+  height: 84px;
+  font-size: 14px;
+  color: #C0C0C0;
+}
